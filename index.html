@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Huyền Thoại Thể Thao</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+}
+
+h1{
+    text-align:center;
+    padding:25px 0;
+}
+
+.menu{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.menu button{
+    padding:12px 25px;
+    margin:10px;
+    font-size:18px;
+    font-weight:bold;
+    background:#ffd700;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.menu button:hover{
+    background:#ffb700;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding-bottom:40px;
+}
+
+.player{
+    display:flex;
+    background:rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border-radius:15px;
+    margin-bottom:30px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.4);
+    transition:0.4s;
+}
+
+.player:hover{
+    transform:scale(1.02);
+}
+
+.player img{
+    width:280px;
+    height:350px;
+    object-fit:cover;
+}
+
+.info{
+    padding:20px;
+    flex:1;
+}
+
+.info h2{
+    margin-top:0;
+}
+
+table{
+    margin:15px 0;
+    border-collapse:collapse;
+}
+
+td{
+    padding:6px 12px;
+}
+
+td:first-child{
+    font-weight:bold;
+    color:#ffd700;
+}
+
+.section{
+    display:none;
+}
+
+@media(max-width:768px){
+    .player{
+        flex-direction:column;
+    }
+    .player img{
+        width:100%;
+        height:300px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>🏆 CÁC HUYỀN THOẠI THỂ THAO 🏆</h1>
+
+<div class="menu">
+<button onclick="show('football')">⚽ Bóng Đá</button>
+<button onclick="show('basketball')">🏀 Bóng Rổ</button>
+<button onclick="show('badminton')">🏸 Cầu Lông</button>
+</div>
+
+<div class="container">
+
+<!-- ================= BÓNG ĐÁ ================= -->
+<div id="football" class="section">
+
+<h1>⚽ BÓNG ĐÁ</h1>
+
+<!-- Shevchenko -->
+<div class="player">
+<img src="https://i.postimg.cc/66fZLTcy/8e4b2c408721025bba07c62b5225805b.jpg">
+<div class="info">
+<h2>Andriy Shevchenko</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Ukraine</td></tr>
+<tr><td>Năm sinh:</td><td>1976</td></tr>
+<tr><td>Vị trí:</td><td>Tiền đạo</td></tr>
+<tr><td>CLB nổi bật:</td><td>AC Milan</td></tr>
+<tr><td>Quả Bóng Vàng:</td><td>2004</td></tr>
+</table>
+<p>Huyền thoại bóng đá Ukraine với khả năng dứt điểm sắc bén, từng giành Champions League cùng AC Milan và Quả Bóng Vàng năm 2004.</p>
+</div>
+</div>
+
+<!-- Kaká -->
+<div class="player">
+<img src="https://i.postimg.cc/fRbZKKnh/kaka-2-1630-1669693231414351288723.jpg">
+<div class="info">
+<h2>Kaká</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Brazil</td></tr>
+<tr><td>Năm sinh:</td><td>1982</td></tr>
+<tr><td>Vị trí:</td><td>Tiền vệ công</td></tr>
+<tr><td>CLB nổi bật:</td><td>AC Milan</td></tr>
+<tr><td>Quả Bóng Vàng:</td><td>2007</td></tr>
+</table>
+<p>Một trong những tiền vệ tấn công thanh lịch nhất lịch sử với những pha bứt tốc và dứt điểm đẳng cấp.</p>
+</div>
+</div>
+
+<!-- Messi -->
+<div class="player">
+<img src="https://i.postimg.cc/W30P3YrC/messi.webp">
+<div class="info">
+<h2>Lionel Messi</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Argentina</td></tr>
+<tr><td>Năm sinh:</td><td>1987</td></tr>
+<tr><td>Vị trí:</td><td>Tiền đạo</td></tr>
+<tr><td>CLB nổi bật:</td><td>Barcelona</td></tr>
+<tr><td>Quả Bóng Vàng:</td><td>8 lần</td></tr>
+</table>
+<p>Thiên tài bóng đá với kỹ thuật siêu việt, khả năng kiến tạo và ghi bàn hàng đầu lịch sử.</p>
+</div>
+</div>
+
+<!-- Ronaldo -->
+<div class="player">
+<img src="https://i.postimg.cc/28kfkw50/Getty-Images888822672.webp">
+<div class="info">
+<h2>Cristiano Ronaldo</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Bồ Đào Nha</td></tr>
+<tr><td>Năm sinh:</td><td>1985</td></tr>
+<tr><td>Vị trí:</td><td>Tiền đạo</td></tr>
+<tr><td>CLB nổi bật:</td><td>Real Madrid</td></tr>
+<tr><td>Quả Bóng Vàng:</td><td>5 lần</td></tr>
+</table>
+<p>Biểu tượng của ý chí và kỷ luật, sở hữu hơn 800 bàn thắng và vô số danh hiệu lớn.</p>
+</div>
+</div>
+
+<!-- Zidane -->
+<div class="player">
+<img src="https://i.postimg.cc/zBzMysBM/images.jpg">
+<div class="info">
+<h2>Zinedine Zidane</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Pháp</td></tr>
+<tr><td>Năm sinh:</td><td>1972</td></tr>
+<tr><td>Vị trí:</td><td>Tiền vệ tấn công</td></tr>
+<tr><td>CLB nổi bật:</td><td>Real Madrid</td></tr>
+<tr><td>Quả Bóng Vàng:</td><td>1998</td></tr>
+</table>
+<p>Huyền thoại người Pháp với kỹ thuật tinh tế và những khoảnh khắc tỏa sáng ở các trận chung kết lớn.</p>
+</div>
+</div>
+
+<!-- Benzema -->
+<div class="player">
+<img src="https://i.postimg.cc/MG62BMrw/tai-xuong-(2).jpg">
+<div class="info">
+<h2>Karim Benzema</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Pháp</td></tr>
+<tr><td>Năm sinh:</td><td>1987</td></tr>
+<tr><td>Vị trí:</td><td>Tiền đạo</td></tr>
+<tr><td>CLB nổi bật:</td><td>Real Madrid</td></tr>
+<tr><td>Quả Bóng Vàng:</td><td>2022</td></tr>
+</table>
+<p>Tiền đạo toàn diện và thủ lĩnh của Real Madrid trong giai đoạn thành công rực rỡ.</p>
+</div>
+</div>
+
+</div>
+
+<!-- ================= BÓNG RỔ ================= -->
+<div id="basketball" class="section">
+
+<h1>🏀 BÓNG RỔ</h1>
+
+<!-- Michael Jordan -->
+<div class="player">
+<img src="https://i.postimg.cc/VL4N5CRC/gettyimages-51744323-594x594.jpg">
+<div class="info">
+<h2>Michael Jordan</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Mỹ</td></tr>
+<tr><td>Năm sinh:</td><td>1963</td></tr>
+<tr><td>Vị trí:</td><td>Hậu vệ ghi điểm</td></tr>
+<tr><td>Đội nổi bật:</td><td>Chicago Bulls</td></tr>
+<tr><td>Chức vô địch NBA:</td><td>6 lần</td></tr>
+</table>
+<p>Được xem là cầu thủ bóng rổ vĩ đại nhất mọi thời đại với 6 chức vô địch NBA và tinh thần thi đấu huyền thoại.</p>
+</div>
+</div>
+
+<!-- LeBron James -->
+<div class="player">
+<img src="https://i.postimg.cc/TY2tnzVd/Le-Bron-James-(51959977144)-(cropped2).jpg">
+<div class="info">
+<h2>LeBron James</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Mỹ</td></tr>
+<tr><td>Năm sinh:</td><td>1984</td></tr>
+<tr><td>Vị trí:</td><td>Tiền phong</td></tr>
+<tr><td>Đội nổi bật:</td><td>Los Angeles Lakers</td></tr>
+<tr><td>Chức vô địch NBA:</td><td>4 lần</td></tr>
+</table>
+<p>Một trong những cầu thủ toàn diện nhất lịch sử NBA với khả năng ghi điểm, kiến tạo và phòng ngự xuất sắc.</p>
+</div>
+</div>
+
+<!-- Kobe Bryant -->
+<div class="player">
+<img src="https://i.postimg.cc/Z5pvnRW5/images-(2).jpg">
+<div class="info">
+<h2>Kobe Bryant</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Mỹ</td></tr>
+<tr><td>Năm sinh:</td><td>1978</td></tr>
+<tr><td>Vị trí:</td><td>Hậu vệ ghi điểm</td></tr>
+<tr><td>Đội nổi bật:</td><td>Los Angeles Lakers</td></tr>
+<tr><td>Chức vô địch NBA:</td><td>5 lần</td></tr>
+</table>
+<p>Biểu tượng của tinh thần "Mamba Mentality", giành 5 chức vô địch NBA cùng Lakers.</p>
+</div>
+</div>
+
+<!-- Magic Johnson -->
+<div class="player">
+<img src="https://i.postimg.cc/BvfDBFrZ/Magic-Johnson.webp">
+<div class="info">
+<h2>Magic Johnson</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Mỹ</td></tr>
+<tr><td>Năm sinh:</td><td>1959</td></tr>
+<tr><td>Vị trí:</td><td>Hậu vệ dẫn bóng</td></tr>
+<tr><td>Đội nổi bật:</td><td>Los Angeles Lakers</td></tr>
+<tr><td>Chức vô địch NBA:</td><td>5 lần</td></tr>
+</table>
+<p>Huyền thoại của kỷ nguyên Showtime Lakers với khả năng kiến tạo và lãnh đạo xuất sắc.</p>
+</div>
+</div>
+
+<!-- Stephen Curry -->
+<div class="player">
+<img src="https://i.postimg.cc/dV2Dvxfd/curry-5-1710403673-152500.jpg">
+<div class="info">
+<h2>Stephen Curry</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Mỹ</td></tr>
+<tr><td>Năm sinh:</td><td>1988</td></tr>
+<tr><td>Vị trí:</td><td>Hậu vệ dẫn bóng</td></tr>
+<tr><td>Đội nổi bật:</td><td>Golden State Warriors</td></tr>
+<tr><td>Chức vô địch NBA:</td><td>4 lần</td></tr>
+</table>
+<p>Người thay đổi cách chơi bóng rổ hiện đại với khả năng ném 3 điểm xuất sắc nhất lịch sử.</p>
+</div>
+</div>
+</div>
+<!-- ================= CẦU LÔNG ================= -->
+<div id="badminton" class="section">
+
+<h1>🏸 CẦU LÔNG</h1>
+
+<!-- Nguyễn Tiến Minh -->
+<div class="player">
+<img src="https://i.postimg.cc/DZytmSy6/photo1658904251880-16589042522162055214126.webp">
+<div class="info">
+<h2>Nguyễn Tiến Minh</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Việt Nam</td></tr>
+<tr><td>Năm sinh:</td><td>1983</td></tr>
+<tr><td>Thể loại:</td><td>Đơn nam</td></tr>
+<tr><td>Thành tích:</td><td>Top 5 thế giới (2010), HCĐ thế giới 2013</td></tr>
+</table>
+<p>Tay vợt nam vĩ đại nhất lịch sử cầu lông Việt Nam.</p>
+</div>
+</div>
+
+<!-- Lin Dan -->
+<div class="player">
+<img src="https://i.postimg.cc/902wGHsV/photo-1-16273100314881833701236.jpg">
+<div class="info">
+<h2>Lin Dan</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Trung Quốc</td></tr>
+<tr><td>Năm sinh:</td><td>1983</td></tr>
+<tr><td>Thể loại:</td><td>Đơn nam</td></tr>
+<tr><td>Thành tích:</td><td>2 HCV Olympic, 5 lần vô địch thế giới</td></tr>
+</table>
+<p>“Super Dan” – một trong những tay vợt vĩ đại nhất mọi thời đại.</p>
+</div>
+</div>
+
+<!-- Lee Chong Wei -->
+<div class="player">
+<img src="https://i.postimg.cc/ZK70qNbV/lee-danh-cau-1560454125-156045-7495-1858-1560454467.webp">
+<div class="info">
+<h2>Lee Chong Wei</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Malaysia</td></tr>
+<tr><td>Năm sinh:</td><td>1982</td></tr>
+<tr><td>Thể loại:</td><td>Đơn nam</td></tr>
+<tr><td>Thành tích:</td><td>3 HCB Olympic, số 1 thế giới 349 tuần</td></tr>
+</table>
+<p>Huyền thoại Malaysia với tốc độ và kỹ thuật phòng thủ đỉnh cao.</p>
+</div>
+</div>
+
+<!-- Taufik Hidayat -->
+<div class="player">
+<img src="https://i.postimg.cc/kgRMXhhB/taufik-hidayat-vo-dich-olympic-671edb.jpg">
+<div class="info">
+<h2>Taufik Hidayat</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Indonesia</td></tr>
+<tr><td>Năm sinh:</td><td>1981</td></tr>
+<tr><td>Thể loại:</td><td>Đơn nam</td></tr>
+<tr><td>Thành tích:</td><td>HCV Olympic 2004, VĐTG 2005</td></tr>
+</table>
+<p>Nổi tiếng với cú backhand smash uy lực bậc nhất lịch sử cầu lông.</p>
+</div>
+</div>
+
+<!-- Viktor Axelsen -->
+<div class="player">
+<img src="https://i.postimg.cc/9Q9VjwrT/viktor-axelsen-olympic-2020-hcv-2.jpg">
+<div class="info">
+<h2>Viktor Axelsen</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Đan Mạch</td></tr>
+<tr><td>Năm sinh:</td><td>1994</td></tr>
+<tr><td>Thể loại:</td><td>Đơn nam</td></tr>
+<tr><td>Thành tích:</td><td>2 HCV Olympic (2020, 2024), 2 VĐTG</td></tr>
+</table>
+<p>Ngôi sao châu Âu thống trị cầu lông thế giới hiện đại.</p>
+</div>
+</div>
+
+</div>
+</div> <!-- đóng container -->
+
+<script>
+function show(id){
+    document.getElementById("football").style.display="none";
+    document.getElementById("basketball").style.display="none";
+    document.getElementById("badminton").style.display="none";
+    document.getElementById(id).style.display="block";
+}
+
+window.onload=function(){
+    show("football");
+}
+</script>
+
+</body>
+</html>
